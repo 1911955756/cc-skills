@@ -15,5 +15,9 @@ Schritte:
    ```
    python3 -m photokit sort scan --config /home/martin/PhotoKit/config.toml --workdir <workdir>
    ```
+   Optional für abweichende Quellen:
+   ```
+   python3 -m photokit sort scan --config /home/martin/PhotoKit/config.toml --workdir <workdir> --dirs <dir1> <dir2>
+   ```
 3. Ergebnis (Anzahl Dateien, Pfad der inventory.csv) zusammenfassen
 4. Nächsten Schritt nennen: `sort-plan` mit demselben Workdir

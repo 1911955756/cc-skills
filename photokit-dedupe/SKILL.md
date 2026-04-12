@@ -13,8 +13,7 @@ Schritte:
 1. Scan (Archiv + Inbox gemeinsam):
    ```
    python3 -m photokit dedupe scan \
-     --input /data/photos/10_MASTER /data/photos/00_INBOX \
-     --workdir <workdir>
+     --dirs 10_MASTER 00_INBOX
    ```
 2. Kandidaten-Anzahl zeigen
 
